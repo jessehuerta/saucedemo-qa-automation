@@ -1,5 +1,7 @@
 # SauceDemo QA Automation
 
+[![QA Automation](https://github.com/jessehuerta/saucedemo-qa-automation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jessehuerta/saucedemo-qa-automation/actions/workflows/ci.yml)
+
 An automated UI test suite for [SauceDemo](https://www.saucedemo.com/),
 built with Python, Selenium WebDriver, and pytest. The suite uses the
 Page Object Model to keep page interactions reusable and assertions in
