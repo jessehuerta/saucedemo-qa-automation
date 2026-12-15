@@ -57,7 +57,9 @@ def test_start_checkout_from_cart(authenticated_browser):
     cart_page.start_checkout()
 
     checkout_page = CheckoutPage(authenticated_browser)
-    assert checkout_page.get_title() == "Checkout: Your Information"
+    assert checkout_page.is_title_displayed(
+        "Checkout: Your Information"
+        )
     
 
 def test_checkout_requires_postal_code(authenticated_browser):
@@ -87,7 +89,9 @@ def test_complete_purchase(authenticated_browser):
     checkout_page.fill_information("Jesse", "Huerta", "01000")
     checkout_page.click_continue()
 
-    assert checkout_page.get_title() == "Checkout: Overview"
+    assert checkout_page.is_title_displayed(
+        "Checkout: Overview"
+        )
 
     checkout_page.click_finish()
 

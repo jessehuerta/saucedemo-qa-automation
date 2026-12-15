@@ -23,6 +23,13 @@ class CheckoutPage:
         )
         return title.text
     
+    def is_title_displayed(self, expected_title):
+        return self.wait.until(
+            EC.text_to_be_present_in_element(
+            self.TITLE, expected_title
+            )
+        )
+    
     def fill_information(self, first_name, last_name, postal_code):
         self.wait.until(
             EC.visibility_of_element_located(self.FIRST_NAME)
